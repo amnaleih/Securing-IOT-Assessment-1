@@ -11,15 +11,15 @@
   5. Protect the private data using Fernet encryption.
 
 # Technologies that was Used
-  Python
-  Pandas
-  NumPy
-  Scikit-learn
-  Cryptography (Fernet)
+  Python,
+  Pandas,
+  NumPy,
+  Scikit-learn,
+  Cryptography (Fernet),
   Excel 
 
 # Machine Learning Model 
-  PolynomialFeatures (degree 2)
+  PolynomialFeatures (degree 2),
   LinearRegression
 
 # Model Evaluation 
